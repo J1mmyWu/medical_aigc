@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+numpy
+scipy
+statsmodels
+matplotlib
+seaborn
+openpyxl
+scikit-learn
+python-multipart
+pillow
+paddleocr
+langchain
+openai
+reportlab
